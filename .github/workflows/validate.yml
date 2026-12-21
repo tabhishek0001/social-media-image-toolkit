@@ -23,6 +23,8 @@ jobs:
           test -s assets/css/style.css
           test -s assets/js/app.js
           test -s assets/favicon.svg
+      - name: Validate SEO pages and editor wiring
+        run: node tests/validate.js
       - name: Check HTML references
         run: |
           grep -q 'assets/css/style.css' index.html
